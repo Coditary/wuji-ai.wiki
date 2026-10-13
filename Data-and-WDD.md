@@ -21,4 +21,4 @@ Flags such as `--json`, `--csv`, `--msgpack`, `--format`, `--pretty` use the sha
 
 ## Driver
 
-Capability `data` — tasks listed under `wuji info driver <id>`.
+Capability `data`, tasks listed under `wuji info driver <id>`.

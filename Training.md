@@ -22,8 +22,8 @@ Prefer `wuji list datasets` over deprecated `wuji dataset list`. [Deprecated com
 
 ## Requirements
 
-- Driver with `train` / `dataset` — `wuji info driver <id>`  
-- Base model and dataset paths are backend-specific — [Drivers](Drivers), [Models & artifacts](Models-and-Artifacts)  
+- Driver with `train` / `dataset`, `wuji info driver <id>`  
+- Base model and dataset paths are backend-specific, [Drivers](Drivers), [Models & artifacts](Models-and-Artifacts)  
 
 ## Resources
 

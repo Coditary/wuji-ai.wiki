@@ -7,9 +7,9 @@ Navigation: `_Sidebar.md` · Footer: `_Footer.md`
 ## Principles
 
 - **English** for all pages  
-- **General** docs—no wiki page per driver ID ([Drivers](Drivers) + registry + `wuji info driver`)  
-- **CLI first**—copy-paste examples; link to `--help`  
-- **No core internals**—usage and extension only  
+- **General** docs, no wiki page per driver ID ([Drivers](Drivers) + registry + `wuji info driver`)  
+- **CLI first**, copy-paste examples; link to `--help`  
+- **No core internals**, usage and extension only  
 
 ## When the CLI changes
 

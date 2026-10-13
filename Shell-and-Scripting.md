@@ -19,7 +19,7 @@ wuji rag "question" --query --collection docs --json | jq .
 
 ## Multi-step workflows
 
-One capability per invocation—chain in the shell:
+One capability per invocation, chain in the shell:
 
 ```bash
 wuji text --image scan.png "extract labels" > labels.txt

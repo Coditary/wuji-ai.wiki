@@ -74,7 +74,7 @@ RAG: raggo, gorag (+ built-in local RAG)
 Decision: laya  
 Upscale: realesrgan, waifu2x, upscayl, chainner, …
 
-Authoritative list: **wuji-registry**, not this wiki. No per-driver wiki pages—use `wuji info driver <id>` and the plugin README in **wuji-driver**.
+Authoritative list: **wuji-registry**, not this wiki. No per-driver wiki pages, use `wuji info driver <id>` and the plugin README in **wuji-driver**.
 
 ## Ship a new driver
 

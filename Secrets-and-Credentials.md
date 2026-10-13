@@ -8,7 +8,7 @@
 |--------|---------|
 | `wuji provider login <id>` | Credential store + `providers` / `apis` / routes in config |
 | Environment variables | Shell / CI (`OPENAI_API_KEY`, AWS for Bedrock, …) |
-| Driver config | e.g. `drivers.vllm.api_key` in `config.yaml` — restrict file permissions |
+| Driver config | e.g. `drivers.vllm.api_key` in `config.yaml`, restrict file permissions |
 
 ```bash
 wuji provider list
@@ -42,7 +42,7 @@ export HF_HOME=~/.cache/huggingface
 
 - `capability_drivers`, paths without secrets  
 - `mcp.json` without embedded tokens  
-- RAG/dataset paths—check data privacy separately  
+- RAG/dataset paths, check data privacy separately  
 
 ## Verify
 

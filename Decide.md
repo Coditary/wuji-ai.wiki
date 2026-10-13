@@ -32,7 +32,7 @@ wuji decide "damage photo" --image photo.jpg --questions vision.json --model lay
 |------|--------|
 | (default) | JSON decision response on stdout |
 | `--pretty` | Indented JSON |
-| `--recordset` | WDD recordset — [Data & WDD](Data-and-WDD) |
+| `--recordset` | WDD recordset, [Data & WDD](Data-and-WDD) |
 
 ## Driver override
 

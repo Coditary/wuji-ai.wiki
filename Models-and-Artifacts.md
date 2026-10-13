@@ -10,9 +10,9 @@
 
 ## Local weights workflow
 
-1. Install driver — [Drivers](Drivers)  
-2. `wuji info driver <id>` — expected inputs  
-3. `wuji info config` — `default_model`, `models_dir`, `api_base`, …  
+1. Install driver, [Drivers](Drivers)  
+2. `wuji info driver <id>`, expected inputs  
+3. `wuji info config`, `default_model`, `models_dir`, `api_base`, …  
 4. Place files where **that** backend expects them  
 5. Test: `wuji text "hi"` or `wuji image "cat"` with `-d` or `capability_drivers`
 
@@ -37,7 +37,7 @@ Physical files live in the backend (e.g. WebUI `models/Lora/`).
 
 ## RAG collections
 
-Not LLM checkpoints—document indexes:
+Not LLM checkpoints, document indexes:
 
 ```bash
 wuji list collections
@@ -48,4 +48,4 @@ wuji info collection <name>
 
 ## Training data
 
-`wuji dataset`, `wuji train` — paths are driver-specific. [Training](Training).
+`wuji dataset`, `wuji train`, paths are driver-specific. [Training](Training).

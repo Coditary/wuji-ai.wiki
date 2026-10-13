@@ -2,13 +2,13 @@
 
 ## Only dummy / no real inference
 
-- `wuji list drivers` — is the plugin installed?  
+- `wuji list drivers`, is the plugin installed?  
 - `wuji config set driver text llama` (or vllm, etc.)  
 - [Drivers](Drivers), [Installation](Installation)  
 
 ## Model not found
 
-- `wuji info config` — `models_dir`, `default_model`, `api_base`  
+- `wuji info config`, `models_dir`, `default_model`, `api_base`  
 - [Models & artifacts](Models-and-Artifacts)  
 - `wuji info driver <id>`  
 
@@ -35,7 +35,7 @@ wuji catalog status
 
 - GPU: `nvidia-smi`  
 - Increase `startup_timeout_seconds` under `drivers.<id>`  
-- Check `.wuji/logs/` — [Observability](Observability)  
+- Check `.wuji/logs/`, [Observability](Observability)  
 
 ## Confusing command names
 

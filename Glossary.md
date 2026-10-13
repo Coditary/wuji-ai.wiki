@@ -9,7 +9,7 @@ A backend with a stable **ID** (`llama`, `vllm`, `dummy`, `a1111`, …). Impleme
 - `-d <id>` or `default_driver` / `capability_drivers` in config
 
 **Built-in:** e.g. `dummy`, `ffmpeg`, local RAG, cloud APIs after login.  
-**Plugin:** `rqp install wuji <id>` — [Drivers](Drivers).
+**Plugin:** `rqp install wuji <id>`, [Drivers](Drivers).
 
 ## Capability
 
@@ -29,7 +29,7 @@ A **models.dev** vendor entry (OpenAI, Anthropic, …). Not the same as a driver
 
 ## Route
 
-Your config mapping from a model name to a cloud API. `wuji list routes` — [Cloud providers](Cloud-Providers).
+Your config mapping from a model name to a cloud API. `wuji list routes`, [Cloud providers](Cloud-Providers).
 
 ## Model (two meanings)
 

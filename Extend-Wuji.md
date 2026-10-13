@@ -1,6 +1,6 @@
 # Extend Wuji
 
-Two main paths—no core internals required for users.
+Two main paths, no core internals required for users.
 
 ## 1. Ship a driver plugin
 
@@ -22,4 +22,4 @@ wuji config set driver <capability> <id>
 
 ## Wiki policy
 
-Keep this wiki **general**—registry + `wuji info driver <id>` for per-backend detail, not one wiki page per driver ID.
+Keep this wiki **general**, registry + `wuji info driver <id>` for per-backend detail, not one wiki page per driver ID.

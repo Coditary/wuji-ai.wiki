@@ -35,12 +35,12 @@ RAG indexes may live **outside** `.wuji/` via `--store-root` / `--store-dir`. [R
 
 | Data | Location |
 |------|----------|
-| API credentials | Config + auth store — [Secrets](Secrets-and-Credentials) |
-| GGUF files | `drivers.<id>.models_dir` — [Models & artifacts](Models-and-Artifacts) |
+| API credentials | Config + auth store, [Secrets](Secrets-and-Credentials) |
+| GGUF files | `drivers.<id>.models_dir`, [Models & artifacts](Models-and-Artifacts) |
 | SD checkpoints | Backend install (e.g. WebUI `models/`) |
 | Application source | Your git repo; independent of `.wuji/` |
 
-Commit `.wuji/` without secrets, or gitignore it—team choice.
+Commit `.wuji/` without secrets, or gitignore it, team choice.
 
 ## Global vs per-project
 

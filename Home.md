@@ -1,6 +1,6 @@
 # Wuji Wiki
 
-**Wuji** is a unified CLI for local AI backends and cloud APIs. This wiki covers how to **use** and **extend** Wuji (drivers, ReqPack)—not internal core implementation details.
+**Wuji** is a unified CLI for local AI backends and cloud APIs. This wiki covers how to **use** and **extend** Wuji (drivers, ReqPack), not internal core implementation details.
 
 When this wiki and the CLI disagree, trust **`wuji <command> --help`**.
 
@@ -52,6 +52,6 @@ When this wiki and the CLI disagree, trust **`wuji <command> --help`**.
 
 ## Repositories
 
-- [wuji-ai](https://github.com/Coditary/wuji-ai) — CLI  
-- [wuji-driver](https://github.com/Coditary/wuji-driver) — plugin drivers  
-- [wuji-registry](https://github.com/Coditary/wuji-registry) — ReqPack catalog  
+- [wuji-ai](https://github.com/Coditary/wuji-ai): CLI  
+- [wuji-driver](https://github.com/Coditary/wuji-driver): plugin drivers  
+- [wuji-registry](https://github.com/Coditary/wuji-registry): ReqPack catalog  

@@ -8,7 +8,7 @@ wuji stats --since 24h
 wuji stats --since 7d
 ```
 
-Reads `.wuji/metrics/requests.jsonl` (text generation log). Useful for rough usage and latency trends—not full APM.
+Reads `.wuji/metrics/requests.jsonl` (text generation log). Useful for rough usage and latency trends, not full APM.
 
 ## Resources
 

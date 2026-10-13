@@ -1,6 +1,6 @@
 # Catalog (models.dev)
 
-Wuji caches a slim **models.dev** index under `.wuji/catalog/`. It is **metadata only**—no weight downloads.
+Wuji caches a slim **models.dev** index under `.wuji/catalog/`. It is **metadata only**, no weight downloads.
 
 ## Commands
 

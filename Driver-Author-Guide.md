@@ -24,7 +24,7 @@ Document behavior in the plugin README; link patterns from [Drivers](Drivers).
 
 ## Wiki
 
-Do not add a mandatory wiki page per driver ID—update registry and CLI help instead.
+Do not add a mandatory wiki page per driver ID, update registry and CLI help instead.
 
 ## Links
 

@@ -1,6 +1,6 @@
 # Cloud providers
 
-Cloud text (and configured APIs) use **providers** from the models.dev catalog—not local GGUF files.
+Cloud text (and configured APIs) use **providers** from the models.dev catalog, not local GGUF files.
 
 Prerequisite: [Catalog](Catalog) (`wuji catalog sync`).
 
@@ -36,8 +36,8 @@ The CLI prints hints (API key URLs) during login.
 
 ## Labs and routes
 
-- **Labs:** `wuji list labs` — catalog metadata  
-- **Routes:** `wuji list routes` — your active config  
+- **Labs:** `wuji list labs`, catalog metadata  
+- **Routes:** `wuji list routes`, your active config  
 
 ## Environment variables
 
